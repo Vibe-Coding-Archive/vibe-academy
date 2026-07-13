@@ -1,0 +1,74 @@
+name: 발표자료 제작 요청
+description: HTML 발표자료 제작을 요청한다
+title: "[Presentation] "
+labels: ["presentation"]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 대상 주차·교시
+      placeholder: "예: Week 1, Lesson 1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: input
+    attributes:
+      label: 입력 자료
+      description: 사용할 승인된 강의 콘텐츠 파일 경로
+    validations:
+      required: true
+
+  - type: textarea
+    id: output
+    attributes:
+      label: 산출물
+      description: "생성할 파일 경로 (예: presentations/week-01/lesson-01/index.html)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: 작업 범위
+      description: 제작할 슬라이드 범위 또는 특별 요구사항
+    validations:
+      required: false
+
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: 제외 범위
+    validations:
+      required: false
+
+  - type: input
+    id: assignee
+    attributes:
+      label: 담당자
+    validations:
+      required: false
+
+  - type: dropdown
+    id: agent
+    attributes:
+      label: 사용 Agent
+      options:
+        - Presentation Builder
+        - 직접 제작
+    validations:
+      required: true
+
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 조건
+      value: |
+        - [ ] index.html 생성 완료
+        - [ ] 디자인 시스템 CSS 연결 확인
+        - [ ] 키보드 이동 동작 확인
+        - [ ] 16:9 화면 기준 넘침 없음 확인
+        - [ ] 브라우저 콘솔 오류 없음 확인
+        - [ ] PR 생성 및 리뷰 요청
+    validations:
+      required: true

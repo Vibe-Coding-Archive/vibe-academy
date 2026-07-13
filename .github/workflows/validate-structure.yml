@@ -1,0 +1,24 @@
+name: Validate Repository Structure
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  check-structure:
+    name: Check required files and folders
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Make check script executable
+        run: chmod +x scripts/check-structure.sh
+
+      - name: Run structure check
+        run: bash scripts/check-structure.sh

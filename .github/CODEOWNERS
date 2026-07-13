@@ -1,0 +1,14 @@
+# CODEOWNERS
+#
+# 실제 GitHub 사용자명 또는 팀명을 아래 예시에 맞게 작성한다.
+# 설정하지 않으면 PR에 자동 리뷰 요청이 발생하지 않는다.
+#
+# 예시:
+# /docs/research/       @organization/research-team
+# /docs/reviews/        @organization/review-team
+# /docs/decisions/      @organization/review-team
+# /content/             @organization/curriculum-team
+# /presentations/       @organization/presentation-team
+# /design-system/       @organization/design-team
+# /agents/              @organization/core-team
+# /.github/             @organization/core-team

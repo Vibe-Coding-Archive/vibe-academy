@@ -1,0 +1,64 @@
+name: 버그 리포트
+description: 파일 오류, 발표자료 문제, 스크립트 오류 등을 신고한다
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 문제 설명
+      description: 어떤 문제가 발생했는지 설명한다
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 재현 방법
+      placeholder: |
+        1. ...
+        2. ...
+        3. 오류 발생
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 예상한 동작
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: 실제 동작
+    validations:
+      required: true
+
+  - type: input
+    id: file
+    attributes:
+      label: 관련 파일 경로
+    validations:
+      required: false
+
+  - type: textarea
+    id: output
+    attributes:
+      label: 산출물
+      description: 수정 후 변경되어야 할 파일
+    validations:
+      required: false
+
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 조건
+      value: |
+        - [ ] 문제 원인 파악
+        - [ ] 수정 완료
+        - [ ] 재현 불가 확인
+        - [ ] PR 생성
+    validations:
+      required: true

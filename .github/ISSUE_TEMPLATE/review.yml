@@ -1,0 +1,74 @@
+name: 검토 요청
+description: 리서치, 콘텐츠, 발표자료 검토를 요청한다
+title: "[Review] "
+labels: ["review"]
+body:
+  - type: dropdown
+    id: target_type
+    attributes:
+      label: 검토 대상 유형
+      options:
+        - 리서치 통합본
+        - 강의 콘텐츠
+        - HTML 발표자료
+    validations:
+      required: true
+
+  - type: textarea
+    id: input
+    attributes:
+      label: 검토할 파일 경로
+      description: 검토 대상 파일 경로를 모두 작성한다
+    validations:
+      required: true
+
+  - type: textarea
+    id: output
+    attributes:
+      label: 산출물
+      description: "작성할 검토 결과 파일 경로 (예: docs/reviews/week1-research-review.md)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: focus
+    attributes:
+      label: 집중 검토 요청 사항
+      description: 특별히 확인해 달라는 부분이 있으면 작성한다
+    validations:
+      required: false
+
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: 제외 범위
+    validations:
+      required: false
+
+  - type: input
+    id: assignee
+    attributes:
+      label: 담당자
+    validations:
+      required: false
+
+  - type: dropdown
+    id: agent
+    attributes:
+      label: 사용 Agent
+      options:
+        - Reviewer
+        - 직접 검토
+    validations:
+      required: true
+
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 조건
+      value: |
+        - [ ] docs/reviews/ 에 검토 결과 작성 완료
+        - [ ] 사람이 결정해야 할 항목 정리 완료
+        - [ ] PR 생성 및 리뷰 요청
+    validations:
+      required: true

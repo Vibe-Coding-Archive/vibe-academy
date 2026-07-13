@@ -1,0 +1,33 @@
+/* design-system/tokens.css
+   공통 디자인 토큰. 모든 발표자료의 첫 번째 <link>로 연결한다. */
+
+:root {
+  /* 색상 */
+  --color-background: #ffffff;
+  --color-surface: #f6f7f8;
+  --color-text: #202124;
+  --color-muted: #5f6368;
+  --color-primary: #176b4d;
+  --color-accent: #2563eb;
+  --color-warning: #b45309;
+
+  /* 글자 크기 (40~50대 초보자 기준: 작지 않게) */
+  --font-title: 52px;
+  --font-heading: 38px;
+  --font-body: 26px;
+  --font-caption: 18px;
+
+  /* 여백 */
+  --space-sm: 12px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 64px;
+
+  /* 테두리 반경 */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+
+  /* 슬라이드 크기 (16:9) */
+  --slide-width: 1280px;
+  --slide-height: 720px;
+}

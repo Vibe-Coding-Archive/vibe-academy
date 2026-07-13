@@ -1,0 +1,73 @@
+name: 콘텐츠 작성 요청
+description: 주차·교시별 강의 콘텐츠 작성을 요청한다
+title: "[Content] "
+labels: ["content"]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: 대상 주차·교시
+      placeholder: "예: Week 1, Lesson 2"
+    validations:
+      required: true
+
+  - type: textarea
+    id: input
+    attributes:
+      label: 입력 자료
+      description: 사용할 커리큘럼, 리서치, 리뷰, 결정 문서 경로
+    validations:
+      required: true
+
+  - type: textarea
+    id: output
+    attributes:
+      label: 산출물
+      description: "작성할 파일 경로 (예: content/week-01/lesson-02/)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: 작업 범위
+      description: lesson.md / exercise.md / instructor-notes.md 중 작성할 파일 명시
+    validations:
+      required: true
+
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: 제외 범위
+    validations:
+      required: false
+
+  - type: input
+    id: assignee
+    attributes:
+      label: 담당자
+    validations:
+      required: false
+
+  - type: dropdown
+    id: agent
+    attributes:
+      label: 사용 Agent
+      options:
+        - Curriculum Writer
+        - 직접 작성
+    validations:
+      required: true
+
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 조건
+      value: |
+        - [ ] lesson.md 작성 완료
+        - [ ] exercise.md 작성 완료
+        - [ ] instructor-notes.md 작성 완료
+        - [ ] 학습 목표·실습·산출물 연결 확인
+        - [ ] PR 생성 및 리뷰 요청
+    validations:
+      required: true
